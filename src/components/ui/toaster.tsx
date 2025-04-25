@@ -26,7 +26,7 @@ export const Toaster = () => {
             {toast.type === 'loading' ? (
               <Spinner
                 size="sm"
-                color="blue.solid"
+                color="var(--theme-color-primary)"
               />
             ) : (
               <Toast.Indicator />
