@@ -1,6 +1,5 @@
 import type { Props as ItemProps } from '@/src/components/pageComponents/home/Examples/Item'
 import List from '@/src/components/pageComponents/home/Examples/List'
-
 import connectWallet from '@/src/components/pageComponents/home/Examples/demos/ConnectWallet'
 import ensName from '@/src/components/pageComponents/home/Examples/demos/EnsName'
 import hashHandling from '@/src/components/pageComponents/home/Examples/demos/HashHandling'
